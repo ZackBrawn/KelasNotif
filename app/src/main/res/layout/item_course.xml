@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    style="@style/Widget.KelasNotif.Card">
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/tv_course_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nama matkul"
+            style="@style/TextAppearance.KelasNotif.CardTitle"/>
+        <TextView
+            android:id="@+id/tv_course_meta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Dosen • Semester -"
+            style="@style/TextAppearance.KelasNotif.BodySecondary"/>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+            <Button
+                android:id="@+id/btn_course_edit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Ubah"
+                android:layout_weight="1"
+                style="?attr/materialButtonOutlinedStyle"/>
+            <Button
+                android:id="@+id/btn_course_delete"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Hapus"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                style="?attr/materialButtonOutlinedStyle"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
